@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rooms - Serene Hotel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link href="https://fonts.googleapis.com/css?family=Josefin+Sans:300,400,400i|Nunito:300,300i" rel="stylesheet">
+    <script src="script.js" defer></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="content flex_space">
+        <div class="logo">
+            <img src="images/logo2.png">
+        </div>
+
+        <div class="navlinks">
+            <ul id="menulist">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About_us.html">About</a></li>
+                <li><a href="rooms.html">Rooms</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <span class="fa fa-bars" onclick="menutoggle()"></span>
+        </div>
+    </div>
+</header>
+
+<script>
+    var menulist = document.getElementById('menulist');
+    menulist.style.maxHeight = "0px";
+
+    function menutoggle() {
+        if (menulist.style.maxHeight == "0px") {
+            menulist.style.maxHeight = "100vh";
+        } else {
+            menulist.style.maxHeight = "0px";
+        }
+    }
+</script>
+
+<br><br><br><br>
+
+<div class="rooms_page">
+
+    <h1 style="text-align:center; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+        Discover Our Elegant Rooms
+    </h1>
+
+    <div style="padding: 50px;">
+
+        <!-- Single Room -->
+        <div style="margin-bottom:80px;">
+            <h2>Single Room</h2>
+            <img src="images/single/image_single1.jpg" 
+                 style="width:700px; height:450px; display:block; margin:auto; padding:30px 0;">
+            <p>
+                Our Single Room is designed for solo travelers seeking comfort and simplicity.
+                Featuring a cozy bed, modern décor, and essential amenities,
+                it offers a peaceful retreat after a long day.
+            </p>
+            <h4 style="color:#8B1F1F;">€100 per day</h4>
+            <button class="primary-btn">BOOK NOW</button>
+        </div>
+
+        <!-- Double Room -->
+        <div style="margin-bottom:80px;">
+            <h2>Double Room</h2>
+            <img src="images/double/image_double2.jpg" 
+                 style="width:700px; height:450px; display:block; margin:auto; padding:30px 0;">
+            <p>
+                Ideal for couples or friends, our Double Room offers spacious interiors,
+                elegant design, and superior comfort for a relaxing stay.
+            </p>
+            <h4 style="color:#8B1F1F;">€150 per day</h4>
+            <button class="primary-btn">BOOK NOW</button>
+        </div>
+
+        <!-- Suite -->
+        <div style="margin-bottom:80px;">
+            <h2>Luxury Suite</h2>
+            <img src="images/suite/image_suite2.jpg" 
+                 style="width:700px; height:450px; display:block; margin:auto; padding:30px 0;">
+            <p>
+                Experience luxury at its finest in our spacious Suite.
+                Featuring a separate living area, premium furnishings,
+                and breathtaking ambiance.
+            </p>
+            <h4 style="color:#8B1F1F;">€250 per day</h4>
+            <button class="primary-btn">BOOK NOW</button>
+        </div>
+
+        <!-- King Room -->
+        <div style="margin-bottom:80px;">
+            <h2>King Size Room</h2>
+            <img src="images/king/image_king1.jpg" 
+                 style="width:700px; height:450px; display:block; margin:auto; padding:30px 0;">
+            <p>
+                Enjoy ultimate comfort in our King Size Room,
+                featuring a luxurious king-sized bed and modern elegance
+                for a premium stay experience.
+            </p>
+            <h4 style="color:#8B1F1F;">€300 per day</h4>
+            <button class="primary-btn">BOOK NOW</button>
+        </div>
+
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="system">
+        <div class="row">
+            <div class="footer-col">
+                <h4>Serene Hotel</h4>
+                <p style="color:white;">Luxury • Comfort • Elegance</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
